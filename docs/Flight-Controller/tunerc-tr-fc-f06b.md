@@ -6,12 +6,29 @@ The EZ3 currently has two hardware iterations. You can identify the specific ver
 Description: This version features smaller motor solder pads.  
 Note: This is a pre-production/limited version; general users will typically not receive this unit.
 #### Silk-screen: **F06B-25W46**  
-Description: This is the first official retail version and is currently the latest version available.  
+Description: This is the first official retail version.  
 Key Components List:  
   
 1. FC-MCU: AT32F435CGU7
 2. FC-IMU: ICM-42688-P
 3. FC-BARO: DPS310XTSA1
+4. ESC-MCU: EFM8BB51F16G-C-QFN20
+5. RX-MCU: ESP32-C3FH4
+6. RX-RFIC: SX1280IMLTRT  
+#### Silk-screen: **F06B-26W45**
+This version is designated as V1.2, with SKU TR-FC-F06B-2645
+Following are the new changes and features we've made with this EZ3 V1.2 AIO.
+
+- Higher performance LDO is used for further reducing noise.  
+- OSD interface is updated from soldering pads to a connector. You can now plug in the OSD module directly to the EZ3 AIO, no soldering is needed.  
+- TX4 soldering pad is now featured on the board; When you use analog vtx, you can set the TX4 port as SmartAudio.  
+- The power supply path for the ESC MCU is also updated, which means that you don't need to plug in the battery when you update the ESC firmware or do any ESC settings.  
+
+Adjusted select key components. Below is the list of updated key components:  
+
+1. FC-MCU: AT32F435CGU7
+2. FC-IMU: **BMI270**
+3. FC-BARO: **DPS368XTSA1**
 4. ESC-MCU: EFM8BB51F16G-C-QFN20
 5. RX-MCU: ESP32-C3FH4
 6. RX-RFIC: SX1280IMLTRT
